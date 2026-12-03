@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "3.0.1.20261122"
+  version: "3.0.1.20261202"
 
 package:
   name: types-waitress
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/t/types-waitress/types_waitress-${{ version }}.tar.gz
-  sha256: fc5a9765ae171db0e37b9b20d3ba0459a4ede879652ad898b4a7ecd0db5a4f73
+  sha256: fe0166045f002eeb2af6951af5b17b7b9f88897891090ec031a53d0baa6921a3
 
 build:
   number: 0
